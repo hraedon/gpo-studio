@@ -1,0 +1,4 @@
+# Exclude immutable Plan 033 forensic evidence packs from routine search/ripgrep
+# noise. Per docs/plan-033/bound-source-manifest.md, these packs remain tracked
+# and unmodified in Git; do not delete or rewrite them.
+docs/plan-033/wp*-evidence/
